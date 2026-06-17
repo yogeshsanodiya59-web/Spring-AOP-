@@ -1,6 +1,7 @@
 package com.codingshuttle.aopApp.services.impl;
 
-import com.codingshuttle.aopApp.aspects.MyLogging;
+//import com.codingshuttle.aopApp.aspect.MyLogging;
+import com.codingshuttle.aopApp.aspect.MyLogging;
 import com.codingshuttle.aopApp.services.ShipmentService;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
@@ -12,7 +13,7 @@ public class ShipmentServiceImpl implements ShipmentService {
 
     @Override
     @MyLogging
-    public String orderPackage(Long orderId) {
+        public String orderPackage(Long orderId) {
         try {
             log.info("Processing the order...");
             Thread.sleep(1000);
@@ -24,6 +25,7 @@ public class ShipmentServiceImpl implements ShipmentService {
 
     @Override
     @Transactional
+
     public String trackPackage(Long orderId) {
         try {
             log.info("Tracking the order...");
