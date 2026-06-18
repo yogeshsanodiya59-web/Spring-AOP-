@@ -14,7 +14,8 @@ class ShipmentServiceImplTest {
 
     @Test
     void aopTestOrderPackage() {
-        String orderString = shipmentService.orderPackage(-4L);
+        String orderString =
+                shipmentService.orderPackage(-4L);
         log.info(orderString);
     }
 
